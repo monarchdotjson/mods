@@ -29,6 +29,8 @@ This repository is not meant to be downloaded or cloned. Please follow the insta
 | Events     | [Download](https://dbm-network.github.io/download-git/#/home?url=https://github.com/dbm-network/mods/tree/master/events)     |
 | Extensions | [Download](https://dbm-network.github.io/download-git/#/home?url=https://github.com/dbm-network/mods/tree/master/extensions) |
 
+This is an archive of the first interaction I had with code. I was ten years old, trying to become a big shot YouTuber. I made a Discord server and decided I wanted to make a Discord Bot alongside it - I called it "Blackin' Bot" because my favorite color at the time was black.
+
 2.  In the top bar of Discord Bot Maker, click Project → Open Directory of your corresponding package (e.g. Open Actions Directory)
 3.  Extract the contents of the .zip file into the folder you just opened
     (Overwrite existing files if asked)
